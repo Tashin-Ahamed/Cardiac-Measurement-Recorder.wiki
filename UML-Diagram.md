@@ -1,27 +1,28 @@
 ## Unified Modeling Language
 ![uml](https://user-images.githubusercontent.com/54912601/177001173-38dbdb8b-81e8-4a45-a854-6b730313e019.png)
-# RECORDS
-##  -DATE
-### • date measured (presented in dd-mm-yyyy format)
+
+## RECORDS
+###  -DATE
+• date measured (presented in dd-mm-yyyy format)
 ### getDate() will get user input of specific DATE
 ### set() will set the value of DATE takes from user
  
-## -TIME
+### -TIME
  • time measured (presented in hh:mm format) 
 ### getTime() will get user input of current Time of that moment
 ### setTime() will set the value of TIME takes from user
 
-## -Systolic
+### -Systolic
 • Sysstolic pressure in mm Hg (non-negative integer) 
 ### getSystolic() will get user input of current Time of that moment
 ### setSystolic() will set the value of TIME takes from user
 
-## -Diastolic
+### -Diastolic
  • Diastolic pressure in mm Hg (non-negative integer) 
 ### getDiastolic() will get user input of current Time of that moment
 ### setSystolic() will set the value of TIME takes from user
 
-## -Heartrate
+### -Heartrate
  • heart rate in beats per minute (non-negative integer) 
 
 ### getHeartrate() will get user input Heartrate
