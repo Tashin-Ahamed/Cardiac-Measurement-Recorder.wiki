@@ -5,42 +5,43 @@
 ###  -DATE
 • date measured (presented in dd-mm-yyyy format)
 ### getDate() will get user input of specific DATE
-### set() will set the value of DATE takes from user
+### setDate() will set the value of DATE takes from user
  
 ### -TIME
  • time measured (presented in hh:mm format) 
-### getTime() will get user input of current Time of that moment
-### setTime() will set the value of TIME takes from user
+ _getTime()_ will get user input of the current Time of that moment
+ _setTime()_ will set the value of TIME taken from the user
 
 ### -Systolic
-• Sysstolic pressure in mm Hg (non-negative integer) 
-### getSystolic() will get user input of current Time of that moment
-### setSystolic() will set the value of TIME takes from user
+• Systolic pressure in mm Hg (non-negative integer) 
+_getSystolic()_ will get user input of the current Time of that moment
+_setSystolic()_ will set the value of TIME taken from the user
 
 ### -Diastolic
  • Diastolic pressure in mm Hg (non-negative integer) 
-### getDiastolic() will get user input of current Time of that moment
-### setSystolic() will set the value of TIME takes from user
+_getDiastolic()_ will get user input of the current Time of that moment
+_setSystolic()_ will set the value of TIME taken from the user
 
 ### -Heartrate
  • heart rate in beats per minute (non-negative integer) 
+_getHeartrate()_ will get user input Heartrate
+_setHeartrate()_ will set the value taken from the user
 
-### getHeartrate() will get user input Heartrate
-### setHeartrate() will set the value take from user
-## -Comment
-### getComment() will get user input Comment
-### setComment() will set the value take from user
+### -Comment
+ • it will let the user add notes (textual, up to 20 characters)
+_getComment()_ will get user input Comment
+_setComment()_ will set the value taken from the user
 
-   comment (textual, up to 20 characters) 
-# -RECORD_LIST
+### -RECORD_LIST
 
-## -addRecords
+### -addRecords
 • Table of Records
 
-## -deleteRecords
+### -deleteRecords
 • Will delete Records
 
-## -fatchRecordfromDB
+### -fatchRecordfromDB
 • Will fatch Record from Database
-## -updateRecords
+
+### -updateRecords
 • Will update Records
