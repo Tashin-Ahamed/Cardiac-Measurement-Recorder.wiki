@@ -10,7 +10,7 @@ Welcome to the Cardiac Measurement Recorder wiki! Learn about the app that helps
 2. [Features](https://github.com/Tashin-Ahamed/Cardiac-Measurement-Recorder/wiki/Features)
 3. [UML Diagram](https://github.com/Tashin-Ahamed/Cardiac-Measurement-Recorder/wiki/UML-Diagram)
 4. [User Interface Mockup](https://github.com/Tashin-Ahamed/Cardiac-Measurement-Recorder/wiki/User-Interface-Mockup)
-5. [Story Board Sequence](https://github.com/Tashin-Ahamed/Cardiac-Measurement-Recorder/wiki/Story-Board-Sequence)
+5. [Javadoc and Hosting](https://github.com/Tashin-Ahamed/Cardiac-Measurement-Recorder/wiki/Javadoc-and-Hosting)
  
 
 
